@@ -1,0 +1,7 @@
+Welcome to the radio_mailbox_Yun_yellow wiki!
+
+This repo is the third and final piece of the arduino mailbox alert system.  The arduino Yun takes a signal from radio_mailbox_green arduino when a mail delivery is sensed then the Yun uses Temboo & Twilio to send texts to Annie's cell phones.
+
+
+***
+
